@@ -1,0 +1,95 @@
+{
+  "best_score": 83,
+  "events": [
+    {
+      "t_unix": 1767687973.7931712,
+      "score": 83,
+      "peakImp": 1344618482,
+      "impulseSum": 1355814976,
+      "durationTicks": 3,
+      "riseTicks": 1,
+      "sharpness": 1344618482
+    },
+    {
+      "t_unix": 1767687924.7128801,
+      "score": 81,
+      "peakImp": 1061567817,
+      "impulseSum": 1118839359,
+      "durationTicks": 4,
+      "riseTicks": 2,
+      "sharpness": 530783908
+    },
+    {
+      "t_unix": 1767687949.1498477,
+      "score": 80,
+      "peakImp": 1064841430,
+      "impulseSum": 1099060781,
+      "durationTicks": 3,
+      "riseTicks": 1,
+      "sharpness": 1064841430
+    },
+    {
+      "t_unix": 1767687190.255996,
+      "score": 80,
+      "peakImp": 1058159733,
+      "impulseSum": 1089523390,
+      "durationTicks": 3,
+      "riseTicks": 1,
+      "sharpness": 1058159733
+    },
+    {
+      "t_unix": 1767687986.1218548,
+      "score": 71,
+      "peakImp": 126921189,
+      "impulseSum": 130269036,
+      "durationTicks": 2,
+      "riseTicks": 1,
+      "sharpness": 126921189
+    },
+    {
+      "t_unix": 1767685987.7530904,
+      "score": 14,
+      "peakImp": 20520378,
+      "impulseSum": 53745151,
+      "durationTicks": 4,
+      "riseTicks": 2,
+      "sharpness": 10260189
+    },
+    {
+      "t_unix": 1767687130.4753184,
+      "score": 13,
+      "peakImp": 19937789,
+      "impulseSum": 23518578,
+      "durationTicks": 2,
+      "riseTicks": 1,
+      "sharpness": 19937789
+    },
+    {
+      "t_unix": 1767687961.4683568,
+      "score": 9,
+      "peakImp": 14721898,
+      "impulseSum": 24342352,
+      "durationTicks": 3,
+      "riseTicks": 1,
+      "sharpness": 14721898
+    },
+    {
+      "t_unix": 1767687936.8145864,
+      "score": 9,
+      "peakImp": 14494940,
+      "impulseSum": 21203017,
+      "durationTicks": 4,
+      "riseTicks": 1,
+      "sharpness": 14494940
+    },
+    {
+      "t_unix": 1767687142.560415,
+      "score": 9,
+      "peakImp": 13200639,
+      "impulseSum": 28161243,
+      "durationTicks": 4,
+      "riseTicks": 2,
+      "sharpness": 6600319
+    }
+  ]
+}
